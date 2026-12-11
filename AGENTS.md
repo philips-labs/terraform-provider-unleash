@@ -1,8 +1,10 @@
 # AGENTS.md
 
 ## Test commands
-npm test
-npm run lint
+- Build: `go build ./...`
+- Vet: `go vet ./...`
+- Acceptance tests: `make testacc` (sets `TF_ACC=1`, needs Docker for the Postgres container)
+- There is no lint config in this repo and CI does not run a linter
 
 ## Loop conventions
 - Report-only week one (L1) before enabling auto-fix (L2)
