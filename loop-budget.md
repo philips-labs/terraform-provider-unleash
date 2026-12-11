@@ -10,7 +10,7 @@
 
 ## On budget exceed
 
-1. Pause schedulers (`scheduler_delete` or disable automations)
+1. Pause the scheduler (`CronDelete` on the daily triage job)
 2. Append event to `loop-run-log.md`
 3. Notify human (Slack / issue / STATE.md High Priority)
 
